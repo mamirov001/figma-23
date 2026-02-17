@@ -1,0 +1,58 @@
+section{
+   
+   
+    margin: 40px 115px;
+   input{
+    width: 1050px;
+height: 46px;
+gap: 10px;
+opacity: 1;
+border-radius: 20px;
+padding-top: 12px;
+padding-bottom: 12px;
+border-width: 1px;
+background: none;
+color: white;
+   }
+   .boxes{
+    color: white;
+   }
+   .box{
+    display: flex;
+    text-align: center;
+    align-items: center;
+   
+    background-color: #3B3B3B;
+    width: 1050px;
+height: 84px;
+gap: 100px;
+opacity: 1;
+border-radius: 20px;
+padding-top: 12px;
+padding-bottom: 12px;
+   }
+   .ichki{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    margin: 12px 40px;
+    gap: 14px;
+   }
+   .ichki1{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    gap: 100px;
+   }
+   ul{
+    color: #00AC4F;
+   }
+   h1{
+font-weight: 600px;
+font-size: 22px;
+line-height: 140%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+   }
+}

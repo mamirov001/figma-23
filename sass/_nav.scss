@@ -1,0 +1,41 @@
+nav{
+display: flex;
+align-items: center;
+text-align: center;
+justify-content: space-between;
+margin: 34px 50px;
+a{
+font-weight: 600px;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: 0%;
+text-align: center;
+text-decoration: none;
+color: white;
+}
+.links{
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    align-items: center;
+}
+button{
+    width: 152px;
+height: 60px;
+gap: 12px;
+opacity: 1;
+border-radius: 20px;
+padding-right: 30px;
+padding-left: 30px;
+background: #A259FF;
+
+font-weight: 600px;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: 0%;
+text-align: center;
+color: white;
+
+}
+
+}
